@@ -1,8 +1,8 @@
 # Chocolate Box News Reader
 
 ## Operations
-1. [News Operations](#news_operations)
-1. [Configuration](#configuration)
+1. [News Operations](Home#news_operations)
+1. [Configuration](Home#configuration)
 1. Connecting to wifi 
 
 ***
