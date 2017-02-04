@@ -32,5 +32,5 @@ Use the following when you've entered Configuration mode.
 |3|Show my wifi access point (AP) information.|
 |6|Show all visible wifi APs in order of signal strength.|
 |4|Toggle the LCD backlight (default on). Use this for visibility/save power when on battery.|
-|7|Abbreviated Help to facilitate connection to a wifi AP with an Android phone tethered through a USB cable. Useful if you're at the [Bandit Coffee Shop](http://thebanditcoffeegroupinc.com/), [Tango Palace](http://tangopalacecoffeecompany.vitrinecanada.com/), or another coffee shop or location.<br/>(about 10 steps.|
+|7|Abbreviated Help to facilitate connection to a wifi AP with an Android phone tethered through a USB cable. Useful if you're at the [Bandit Coffee Shop](http://thebanditcoffeegroupinc.com/), [Tango Palace](http://tangopalacecoffeecompany.vitrinecanada.com/), or another coffee shop or location.<br/>(about 10 steps).|
 |*|Exit Config mode|
