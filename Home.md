@@ -6,6 +6,7 @@
 1. Connecting to wifi 
 
 ***
+<br/>
 ## News Operations
 The following all use the 4x3 Keypad when in "News mode"
 
@@ -19,8 +20,10 @@ The following all use the 4x3 Keypad when in "News mode"
 |3|Give additional detail information about the current news topic.|
 |*|Enter Config mode|
 
+<br/>
 ## Configuration
 Use the following when you've entered Configuration mode.
+
 |Key|Results|
 |:---:|:---|
 |0|Help: Show the list of valid Configuration keys and what the key does.|
@@ -28,5 +31,5 @@ Use the following when you've entered Configuration mode.
 |2|Show my wifi access point (AP) information.|
 |6|Show all visible wifi AP in order of signal strength.|
 |4|Toggle the LCD backlight (default on). Use this for visibility/save power when on battery.|
-|7|Help (abbreviated) to connect to a foreign wifi AP using an Android phone tethered through a USB cable.<br/>(about 10 steps.|
-|*|xit Config mode|
+|7|Abbreviated Help to facilitate connection to a wifi AP with an Android phone tethered through a USB cable. Useful f you're at the [Bandit Coffee Shop](http://thebanditcoffeegroupinc.com/), [Tango Palace](http://tangopalacecoffeecompany.vitrinecanada.com/), or other coffee shop or location.<br/>(about 10 steps.|
+|*|Exit Config mode|
