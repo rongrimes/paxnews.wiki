@@ -3,7 +3,7 @@
 ## Operations
 1. [News Operations](#news_operations)
 1. [Configuration](#configuration)
-1. Connecting to wifi 
+1. [Connecting to wifi](../Connect-to-wifi)
 
 ***
 <br/>
