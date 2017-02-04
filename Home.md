@@ -1,8 +1,8 @@
 # Chocolate Box News Reader
 
 ## Operations
-1. News Operations
-1. Configuration
+1. [News Operations](#news_operations)
+1. [Configuration](#configuration)
 1. Connecting to wifi 
 
 ***
@@ -27,9 +27,10 @@ Use the following when you've entered Configuration mode.
 |Key|Results|
 |:---:|:---|
 |0|Help: Show the list of valid Configuration keys and what the key does.|
-|1|Show my IP address(es). Useful when the CBNR is on your network and you want to ssh/vnc to it.|
-|2|Show my wifi access point (AP) information.|
-|6|Show all visible wifi AP in order of signal strength.|
+|1|Show my Uptime (currently: 8 weeks, 5 days)|
+|2|Show my IP address(es). Useful when the CBNR is on your network and you want to ssh/vnc to it.|
+|3|Show my wifi access point (AP) information.|
+|6|Show all visible wifi APs in order of signal strength.|
 |4|Toggle the LCD backlight (default on). Use this for visibility/save power when on battery.|
-|7|Abbreviated Help to facilitate connection to a wifi AP with an Android phone tethered through a USB cable. Useful f you're at the [Bandit Coffee Shop](http://thebanditcoffeegroupinc.com/), [Tango Palace](http://tangopalacecoffeecompany.vitrinecanada.com/), or other coffee shop or location.<br/>(about 10 steps.|
+|7|Abbreviated Help to facilitate connection to a wifi AP with an Android phone tethered through a USB cable. Useful if you're at the [Bandit Coffee Shop](http://thebanditcoffeegroupinc.com/), [Tango Palace](http://tangopalacecoffeecompany.vitrinecanada.com/), or another coffee shop or location.<br/>(about 10 steps.|
 |*|Exit Config mode|
