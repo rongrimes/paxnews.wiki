@@ -17,16 +17,17 @@
     1. Start tightvncserver
     1. Look for:  
 New 'X' desktop is raspberrypi3:1  
+(Look for the ":1"; if other, substitute ":2" (etc.) for the vnc link).
+    1. Disconnect (Ctrl D). [Optional]
 
-1. (This assumes you have tightvncserver (or similar) on the CBNR).
-1. Start the android app: VxConnectBO (or equivalent) to VNC to the CBNR.
-1. Connect to: 192.168.42.42:1 (previously set up).
-1. login: pi<br/>password: ***
-1. On the Android VNC screen, set the AP & password as required.
-1. Disconnect:
-  1. VNC connection.
-  2. Unplug USB cable.
-  3. Unset Tethering mode on the Android box.
+  1. Start the android app: VNC Viewer.
+  1. Connect to: 192.168.42.42:1 (previously set up).
+  1. login with VNC password (previously set up)
+
+1. Using the VNC screen (on the Android), use the Network icon (usually top right corner) to set the AP.
+1. Use the VNC Viewer keyboard to enter the password (if required).
+1. Disconnect VNC Viewer (from the VNC Viewer panel).
+1. Disconect the Android to CBNR USB cable
 
 *Instructions equally good on an iOS device (probably...)
 
