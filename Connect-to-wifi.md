@@ -15,11 +15,8 @@ The following shows the applications and operations used from an Android(*) plat
 
 <br/>
 ## Android Applications used
-1. JuiceSSH
-1. VNC Viewer (from RealVNC)
-
-## Additional Raspberry Pi application(s)
-1. tightvncviewer
+* JuiceSSH
+* VNC Viewer (from RealVNC)
 
 ***
 
@@ -28,11 +25,11 @@ The following shows the applications and operations used from an Android(*) plat
 1. On the Android:
   1. Set Tethering mode.  
 (Example: Settings > (Connections) Mobile hotspot and tethering > USB tethering: On)
-  1. You only need this step after a reboot, or if you know tightvncserver is not running.  
+  1. You only need this step after a reboot, or if you know vncserver is not running.  
 Start the android app: JuiceSSH.
       1. Connect to the CBNR.
       1. Login.
-      1. Start tightvncserver
+      1. Start vncserver
       1. Look for:  
 New 'X' desktop is raspberrypi3:1  
 (Look for the ":1"; if other, substitute ":2" (etc.) for the vnc link).
