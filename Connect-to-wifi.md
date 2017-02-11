@@ -3,7 +3,10 @@
 ## Operations
 1. [News Operations](Home#news_operations)
 1. [Configuration](Home#configuration)
-1. Connecting to wifi 
+1. Connecting to wifi
+  * [Android Applications used](#Android-Applications-used)
+  * [Additional Raspberry Pi application(s)](#Additional-Raspberry-Pi-applications)
+  * [Connecting the CBNR to wifi](#Connecting-the-CBNR-to-wifi)
 
 ***
 The following shows the applications and operations used from an Android(*) platform 
