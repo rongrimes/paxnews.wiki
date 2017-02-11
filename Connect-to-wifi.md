@@ -5,7 +5,6 @@
 1. [Configuration](Home#configuration)
 1. Connecting to wifi
   * [Android Applications used](#android-applications-used)
-  * [Additional Raspberry Pi application(s)](#additional-raspberry-pi-applications)
   * [Connecting the CBNR to wifi](#connecting-the-cbnr-to-wifi)
 
 ***
