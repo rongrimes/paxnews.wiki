@@ -9,7 +9,9 @@
   * [Connecting the CBNR to wifi](#connecting-the-cbnr-to-wifi)
 
 ***
-The following shows the applications and operations used from an Android(*) platform 
+The CBNR has only a simple 4x3 keypad and a 2x16 LCD display. With this it's virtually impossible to connect to a new Access Point (AP) at a coffee bar, friend's wifi, or corporate wifi. Hence we need to "cheat", and we use an external virtual screen/keyboard on a mobile device to bring up the Raspberry Pi display, and then use the Network icon to connect us to the local AP.
+
+The following shows the applications and operations used from an Android(*) platform.
 
 <br/>
 ## Android Applications used
@@ -46,6 +48,8 @@ New 'X' desktop is raspberrypi3:1
 1. Use the VNC Viewer keyboard to enter the password (if required).
 1. Disconnect VNC Viewer (from the VNC Viewer panel).
 1. Disconect the Android to CBNR USB cable
+
+***
 
 (*) Instructions equally good on an iOS device (probably...)
 
