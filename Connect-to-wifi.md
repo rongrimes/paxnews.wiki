@@ -39,11 +39,12 @@ New 'X' desktop is raspberrypi3:1
   1. login with VNC password (previously set up)
 
 1. Using the VNC screen (on the Android), use the Network icon (usually top right corner) to set the AP.
-  * If trouble finding the APs, try:  
-`sudo service network-manager restart`
+
 1. Use the VNC Viewer keyboard to enter the password (if required).
+
 1. Disconnect VNC Viewer (from the VNC Viewer panel).
-1. Disconect the Android to CBNR USB cable
+
+1. Disconect the Android to CBNR USB cable.
 
 ***
 
