@@ -38,9 +38,9 @@ New 'X' desktop is raspberrypi3:1
   1. Connect to: 192.168.42.42:1 (previously set up).
   1. login with VNC password (previously set up)
 
-1. Using the VNC screen (on the Android), use the Network icon (usually top right corner) to set the AP.
+1. Using the VNC screen (on the Android), use the Network icon (usually top right corner) to select the AP.
 
-1. Use the VNC Viewer keyboard to enter the password (if required).
+1. Use the VNC Viewer keyboard to enter the wifi AP password (if required).
 
 1. Disconnect VNC Viewer (from the VNC Viewer panel).
 
