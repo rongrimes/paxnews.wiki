@@ -13,6 +13,7 @@ The CBNR has only a simple 4x3 keypad and a 2x16 LCD display. With this it's vir
 The following shows the applications and operations used from an Android(*) platform.
 
 <br/>
+
 ## Android Applications used
 * JuiceSSH
 * VNC Viewer (from RealVNC)
