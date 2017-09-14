@@ -7,6 +7,7 @@
 
 ***
 <br/>
+
 ## News Operations
 The following all use the 4x3 Keypad when in "News mode"
 
@@ -21,6 +22,7 @@ The following all use the 4x3 Keypad when in "News mode"
 |*|Enter Config mode|
 
 <br/>
+
 ## Configuration
 Use the following when you've entered Configuration mode.
 
